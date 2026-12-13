@@ -7,6 +7,11 @@ version: 4.0.548
 This skill teaches you how to discover and read current Remotion documentation.
 If this is not relevant, load Remotion Best Practices (`remotion-best-practices` skill) instead.
 
+## House adaptation — how lugas works
+
+- Never invent Remotion API behaviour from memory: search the docs first (this skill), implement from the fetched page, and if the network is down say so instead of guessing.
+- Keep lookups surgical — fetch the one or two pages the task needs (`.md` form), not a crawl.
+
 ## Searching the docs
 
 Use the Algolia search API to find relevant documentation pages:
